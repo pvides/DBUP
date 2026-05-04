@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1a1a2e;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+#searchBar {
+    width: 960px;
+    padding: 8px 14px;
+    margin-bottom: 8px;
+    background: #16213e;
+    border: 2px solid #444;
+    border-radius: 4px;
+    color: #eee;
+    font-family: monospace;
+    font-size: 14px;
+    outline: none;
+}
+
+#searchBar:focus {
+    border-color: #e94560;
+}
+
+canvas {
+    border: 3px solid #e94560;
+    border-radius: 4px;
+    outline: none;
+    image-rendering: pixelated;
+}
