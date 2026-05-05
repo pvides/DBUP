@@ -1,5 +1,5 @@
 // ============================================================
-// DBUP - Donkey Battle Ultimate Punch
+// DBUP - Donkys Beat Up People
 // 75 Levels of Donkey Combat
 // ============================================================
 
@@ -2453,7 +2453,7 @@ function drawTitle() {
 
     ctx.fillStyle = '#eee';
     ctx.font = '18px monospace';
-    ctx.fillText('Donkey Battle Ultimate Punch', W / 2, 200);
+    ctx.fillText('Donkys Beat Up People', W / 2, 200);
 
     ctx.fillStyle = '#aaa';
     ctx.font = '14px monospace';
